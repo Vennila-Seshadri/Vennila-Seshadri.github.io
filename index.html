@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vennila Seshadri · Operations & community in web3 and AI</title>
+<meta name="description" content="Vennila Seshadri runs operations, events and communities in web3 and AI.">
+<meta property="og:title" content="Vennila Seshadri">
+<meta property="og:description" content="Operations and community in web3 and AI.">
+<meta property="og:image" content="img/headshot.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f5ef;--ink:#221a35;--soft:#6c6478;--line:#e7e1d5;--card:#fffdf9;
+--mari:#e8a02a;--mariT:#a8650a;--mari2:#fcefd6;--ind:#3b2f6b;--ind2:#ece9f6;--teal:#2f7d74;--teal2:#dff0ec;--rose:#c9606a;--rose2:#f8e3e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Manrope",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%;display:block}p{margin:0}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:500;margin:0;line-height:1.08;letter-spacing:-.015em;font-variation-settings:"SOFT" 60,"opsz" 96}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:max(5vw,22px)}
+section{padding-block:clamp(72px,10vw,128px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ind)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mari);box-shadow:0 0 0 4px var(--mari2)}
+.shead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:end;margin-bottom:clamp(44px,6vw,72px)}
+.shead .num{font-family:"Fraunces",serif;font-size:clamp(64px,8vw,104px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mari);font-weight:600}
+.shead h2{font-size:clamp(32px,4vw,48px);max-width:20ch;margin-top:12px}
+.shead h2 i{color:var(--ind)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:14px;font:700 15.5px/1 "Manrope",sans-serif;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--mari)}
+.btn.ind{background:var(--ind);border-color:var(--ind);color:#fff}
+.btn.mari{background:var(--mari);border-color:var(--mari);color:var(--ink)}
+.btn.mari:hover{box-shadow:4px 4px 0 var(--ink)}
+
+/* nav */
+nav{position:sticky;top:14px;z-index:10;padding-inline:max(4vw,14px)}
+nav .bar{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 22px;border-radius:999px;background:rgba(255,253,249,.8);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 30px -22px rgba(34,26,53,.5)}
+nav .mark{font-family:"Fraunces",serif;font-size:21px;font-weight:600;text-decoration:none}
+nav .mark span{color:var(--mari)}
+nav .links{display:flex;gap:6px;font-size:14.5px;font-weight:600}
+nav .links a{text-decoration:none;color:var(--soft);padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav .links a:hover{background:var(--ind2);color:var(--ind)}
+nav .btn{padding:11px 20px;border-radius:999px;font-size:14px}
+@media(max-width:860px){nav .links{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(48px,7vw,96px) clamp(64px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,88px);align-items:center}
+.photo{position:relative;width:min(100%,420px);justify-self:center;aspect-ratio:4/5}
+.photo .back{position:absolute;inset:18px -18px -18px 18px;border-radius:999px 999px 30px 30px;background:var(--mari2);border:1.5px solid var(--mari)}
+.photo .arch{position:absolute;inset:0;border-radius:999px 999px 30px 30px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(34,26,53,.6)}
+.photo .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.spin{position:absolute;left:-46px;top:38%;width:118px;height:118px;border-radius:50%;background:var(--ind);color:#fff;display:grid;place-items:center;box-shadow:0 16px 30px -16px rgba(34,26,53,.7)}
+.spin svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 18s linear infinite}
+.spin text{font:700 9.6px "Manrope",sans-serif;letter-spacing:.32em;fill:#fff;text-transform:uppercase}
+.spin b{font-family:"Fraunces",serif;font-size:28px;color:var(--mari);font-weight:600}
+@keyframes rot{to{transform:rotate(360deg)}}
+.tag{position:absolute;padding:10px 16px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 14px 28px -18px rgba(34,26,53,.55);animation:bob 6s ease-in-out infinite}
+.tag.t1{top:6%;right:-10%;background:var(--card);border:1.5px solid var(--ink);--r:4deg;transform:rotate(var(--r))}
+.tag.t1 em{font-family:"Fraunces",serif;font-style:normal;color:var(--mariT);font-size:20px;margin-right:6px}
+.tag.t2{bottom:16%;right:-14%;background:var(--teal);color:#fff;--r:-3deg;transform:rotate(var(--r));animation-delay:-2s}
+.tag.t3{bottom:-4%;left:8%;background:var(--mari);color:var(--ink);--r:2deg;transform:rotate(var(--r));animation-delay:-4s}
+@keyframes bob{50%{transform:rotate(var(--r)) translateY(-9px)}}
+.hero h1{font-size:clamp(60px,8.4vw,108px);line-height:.95;letter-spacing:-.03em;margin-top:22px}
+.hero h1 .sur{position:relative;display:inline-block;font-style:italic;color:var(--ind);font-weight:400}
+.hero h1 .sur svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.3em;overflow:visible}
+.hero h1 .sur path{fill:none;stroke:var(--mari);stroke-width:6;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s .5s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lead{font-size:clamp(18px,1.7vw,20.5px);color:var(--soft);margin-top:30px;max-width:31em;line-height:1.6}
+.lead b{color:var(--ink);font-weight:700}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:38px}
+.socials{display:flex;gap:10px;margin-left:6px}
+.socials a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);font-size:13px;font-weight:800;text-decoration:none;color:var(--ind);transition:background .2s,border-color .2s}
+.socials a:hover{background:var(--ind2);border-color:var(--ind)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.photo{order:2;width:min(80%,380px);margin-top:24px}.spin{left:-28px;width:96px;height:96px}.tag.t1{right:-6%}.tag.t2{right:-8%}}
+
+/* marquee */
+.marq{background:var(--mari);transform:rotate(-1.6deg);margin:10px -2vw;padding:18px 0;overflow:hidden;border-block:1.5px solid var(--ink)}
+.marq .track{display:flex;width:max-content;animation:slide 34s linear infinite}
+.marq span{display:flex;align-items:center;gap:30px;padding-right:30px;font-family:"Fraunces",serif;font-size:24px;font-style:italic;color:var(--ink)}
+.marq span::after{content:"✺";font-style:normal;font-size:18px;color:var(--ind)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* timeline */
+.tl{position:relative;padding-left:44px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--mari),var(--ind))}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px 34px;margin-bottom:22px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:28px;transition:transform .35s,box-shadow .35s}
+.job:hover{transform:translateX(6px);box-shadow:0 20px 40px -30px rgba(34,26,53,.5)}
+.job::before{content:"";position:absolute;left:-41px;top:36px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--mari)}
+.job .when{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ind);background:var(--ind2);padding:5px 12px;border-radius:8px}
+.job h3{font-size:clamp(25px,2.6vw,31px);margin-top:14px}
+.job .jr{color:var(--soft);margin-top:6px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;background:var(--mari2);color:var(--mariT)}
+.pts{list-style:none;margin:0;padding:0;display:grid;gap:14px;align-content:center}
+.pts li{position:relative;padding-left:26px;color:#3e3650;font-size:16px}
+.pts li::before{content:"→";position:absolute;left:0;top:0;color:var(--mari);font-weight:800}
+.pts b{color:var(--ink);font-weight:700}
+.job.pause{background:transparent;border-style:dashed}
+.job.pause::before{border-color:var(--soft)}
+.job.pause h3{color:var(--soft);font-style:italic}
+@media(max-width:760px){.job{grid-template-columns:1fr;padding:26px}.tl{padding-left:32px}.tl::before{left:5px}.job::before{left:-35px}}
+
+/* skills */
+.dark{background:var(--ind);color:#f2effa}
+.dark .eyebrow{color:#cfc8ee}
+.dark .shead h2{color:#fff}.dark .shead h2 i{color:var(--mari)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sk{border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px;background:rgba(255,255,255,.04);transition:background .3s,transform .3s}
+.sk:hover{background:rgba(255,255,255,.08);transform:translateY(-4px)}
+.sk .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:20px;font-size:22px}
+.sk h3{font-size:24px;color:#fff;margin-bottom:16px}
+.sk ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:#cfc8ee;font-size:15px}
+.sk li::before{content:"✦ ";color:var(--mari)}
+@media(max-width:860px){.skills{grid-template-columns:1fr}}
+
+/* work */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.wk .pic{position:relative;aspect-ratio:5/4;border-radius:26px;overflow:hidden}
+.wk .pic img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.wk:hover .pic img{transform:scale(1.06)}
+.cat{position:absolute;top:14px;left:14px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.cat.ev{background:rgba(252,239,214,.92);color:var(--mariT)}
+.cat.co{background:rgba(223,240,236,.92);color:var(--teal)}
+.cat.hk{background:rgba(236,233,246,.92);color:var(--ind)}
+.cat.ed{background:rgba(248,227,227,.92);color:var(--rose)}
+.wk .arrow{position:absolute;right:14px;bottom:14px;width:42px;height:42px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:800;color:var(--ind);transform:scale(.6);opacity:0;transition:.35s;text-decoration:none}
+.wk:hover .arrow{transform:none;opacity:1}
+.wk h3{font-size:24px;margin-top:18px}
+.wk p{color:var(--soft);font-size:15px;margin-top:8px}
+.wk .lks{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px}
+.wk .lk{display:inline-block;font-size:14px;font-weight:700;color:var(--ind);text-decoration:none;border-bottom:2px solid var(--mari)}
+.also{margin-top:44px;padding:18px 24px;border-radius:16px;background:var(--mari2);color:#5a4a33;font-size:15px}
+.also b{color:var(--ink)}
+@media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* community */
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:56px}
+.role{position:relative;border-radius:26px;padding:32px 34px;overflow:hidden}
+.role.a{background:var(--teal2)}.role.b{background:var(--rose2)}
+.role .when{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.role h3{font-size:32px;margin:10px 0 4px}
+.role .r{font-weight:700;font-size:15px}
+.role.a .r{color:var(--teal)}.role.b .r{color:var(--rose)}
+.role p{color:#4c4458;margin-top:12px;font-size:15.5px}
+.ev{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(34,26,53,.1)}
+.ev span{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-right:4px}
+.ev a{font-size:13.5px;font-weight:700;text-decoration:none;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.7);transition:background .2s}
+.role.a .ev a{color:var(--teal)}.role.b .ev a{color:var(--rose)}
+.ev a:hover{background:#fff}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.strip figure{margin:0}
+.strip .ph{border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:3/4}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.strip figure:hover img{transform:scale(1.07)}
+.strip figcaption{font-size:14px;font-weight:700;margin-top:12px;line-height:1.4}
+.strip figcaption span{display:block;color:var(--soft);font-weight:500;font-size:13px}
+@media(max-width:860px){.roles{grid-template-columns:1fr}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* design */
+.posters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.posters figure{margin:0}
+.posters img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%;transition:transform .4s}
+.posters figure.wide{grid-column:span 2}.posters figure.wide img{aspect-ratio:2/1}
+.posters .deck button{all:unset;cursor:pointer;display:block;position:relative;width:100%;border-radius:20px;overflow:hidden;background:#111}
+.posters .deck img{object-fit:contain;background:#111}
+.posters .deck span{position:absolute;left:12px;bottom:12px;background:var(--mari);color:var(--ink);font-weight:800;font-size:13px;padding:7px 14px;border-radius:999px;transition:transform .3s}
+.posters .deck button:hover span{transform:translateY(-3px)}
+.posters .deck button:focus-visible{outline:3px solid var(--ind);outline-offset:3px}
+dialog.res .slides{display:grid;gap:14px;padding:16px;background:#f4f1ea}
+dialog.res .slides img{border-radius:10px;box-shadow:0 6px 18px -12px rgba(34,26,53,.5)}
+.posters figure:nth-child(odd):hover img{transform:rotate(-2deg) scale(1.03)}
+.posters figure:nth-child(even):hover img{transform:rotate(2deg) scale(1.03)}
+.posters figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+@media(max-width:760px){.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* contact */
+.contact{padding-bottom:40px}
+.cbox{background:var(--mari);border:1.5px solid var(--ink);border-radius:36px;padding:clamp(40px,7vw,88px);text-align:center;position:relative;overflow:hidden}
+.cbox::before,.cbox::after{content:"";position:absolute;border-radius:50%;border:1.5px solid rgba(34,26,53,.18)}
+.cbox::before{width:420px;height:420px;left:-140px;top:-180px}
+.cbox::after{width:320px;height:320px;right:-100px;bottom:-160px}
+.cbox .eyebrow{color:var(--ink)}.cbox .eyebrow::before{background:var(--ind);box-shadow:0 0 0 4px rgba(59,47,107,.2)}
+.cbox h2{font-size:clamp(42px,6.6vw,84px);line-height:1;margin-top:18px}
+.cbox h2 i{color:var(--ind)}
+.cbox p{margin:20px auto 0;max-width:40ch;font-size:18px;color:#4a3a1c}
+.cbox .acts{justify-content:center;position:relative}
+.cbox .btn{background:var(--card)}
+.cbox .btn.ind{background:var(--ind)}
+footer{text-align:center;padding:24px 0 40px;font-size:13px;color:var(--soft)}
+
+/* resume */
+dialog.res{border:0;padding:0;border-radius:24px;width:min(860px,94vw);max-height:92vh;background:#fff;box-shadow:0 30px 80px -20px rgba(34,26,53,.5)}
+dialog.res::backdrop{background:rgba(34,26,53,.5);backdrop-filter:blur(4px)}
+dialog.res .bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 18px 14px 24px;background:#fff;border-bottom:1px solid var(--line);font-weight:700}
+dialog.res .bar .btn{padding:10px 18px;font-size:14px}
+dialog.res[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tag,.spin svg,.marq .track,dialog.res[open]{animation:none}.hero h1 .sur path{animation:none;stroke-dashoffset:0}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body id="top">
+<nav><div class="bar">
+  <a class="mark" href="#top">Vennila<span>.</span></a>
+  <div class="links"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#community">Community</a><a href="#design">Design</a></div>
+  <a class="btn ind" href="#contact">Say hello</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="photo">
+    <div class="back"></div>
+    <div class="arch"><img src="img/headshot.jpg" alt="Portrait of Vennila Seshadri"></div>
+    <div class="spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#c">Operations · Community · Events · </textPath></text></svg><b>✺</b></div>
+    <div class="tag t1"><em>10+</em>conferences abroad</div>
+    <div class="tag t2">Web3 &amp; AI</div>
+    <div class="tag t3">Pondicherry, India</div>
+  </div>
+  <div>
+    <div class="eyebrow">Operations &amp; community in web3 and AI</div>
+    <h1>Vennila<br><span class="sur">Seshadri<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 14 C 80 4, 180 4, 296 10"/></svg></span></h1>
+    <p class="lead">I bridge people and technology. For nearly four years I've run the <b>events, communities and campaigns</b> that help web3 and AI reach the people they're built for, and I make things happen behind the scenes.</p>
+    <div class="acts">
+      <a class="btn ind" href="mailto:vennilaseshadri11@gmail.com">Email me</a>
+      <button class="btn" type="button" data-resume>View resume</button>
+      <div class="socials"><a href="https://www.linkedin.com/in/vennila-seshadri-9b286b192/" aria-label="LinkedIn">in</a><a href="https://x.com/VennilaSeshadri" aria-label="X">X</a></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+<section id="experience"><div class="wrap">
+  <div class="shead"><div class="num">01</div><div><div class="eyebrow">Experience</div><h2>The roles that <i>shaped</i> how I work.</h2></div></div>
+  <div class="tl" id="jobs"></div>
+</div></section>
+
+<section class="dark" id="skills"><div class="wrap">
+  <div class="shead"><div class="num">02</div><div><div class="eyebrow">Skills</div><h2>One role, <i>many</i> hats.</h2></div></div>
+  <div class="skills">
+    <div class="sk"><div class="ic" style="background:var(--mari2)">🗓️</div><h3>Operations &amp; events</h3><ul><li>Event planning and logistics</li><li>Project management</li><li>Speakers and sponsors</li><li>Programs and bootcamps</li></ul></div>
+    <div class="sk"><div class="ic" style="background:var(--teal2)">🤝</div><h3>Community &amp; growth</h3><ul><li>Community building</li><li>Growth marketing</li><li>Social media and content</li><li>Brand communication</li></ul></div>
+    <div class="sk"><div class="ic" style="background:var(--rose2)">💡</div><h3>People &amp; tech</h3><ul><li>Partnerships and outreach</li><li>Technical writing</li><li>Curriculum design</li><li>Public speaking</li></ul></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="shead"><div class="num">03</div><div><div class="eyebrow">Selected work</div><h2>Things I've organized, managed and <i>built.</i></h2></div></div>
+  <div class="grid" id="grid"></div>
+  <p class="also"><b>Also:</b> <a href="https://lu.ma/web3-chennai" style="color:var(--ind);font-weight:700">Web3 Sangam Chennai</a>, a student meetup at GUVI in April 2023 · A motor racing partnership for TPG Chennai · <a href="https://ethglobal.com/showcase/starkforge-gaxmg" style="color:var(--ind);font-weight:700">StarkForge</a>, Arbitrum Pool Prize at ETHGlobal Istanbul 2023</p>
+</div></section>
+
+<section id="community" style="padding-top:0"><div class="wrap">
+  <div class="shead"><div class="num">04</div><div><div class="eyebrow">Community</div><h2>The communities I helped <i>grow.</i></h2></div></div>
+  <div class="roles">
+    <div class="role a"><div class="when">Jan 2023 – Dec 2025</div><h3>The Phoenix Guild</h3><div class="r">Co-Founder &amp; Chennai Chapter Director</div><p>A nonprofit community for women and non-binary people in web3. We ran meetups, workshops and partnerships, and grew to more than 1,000 members.</p><div class="ev"><span>Events</span><a href="https://lu.ma/TPGchennaiXChennaiGeeks">Chennai chapter launch ↗</a><a href="https://lu.ma/StarkConnect_Chennai">Starknet Connect Chennai ↗</a><a href="https://lu.ma/web3-chennai">Web3 Sangam ↗</a></div></div>
+    <div class="role b"><div class="when">Mar 2023 – Sep 2024</div><h3>H.E.R. DAO</h3><div class="r">Global Steward &amp; India Governance</div><p>Founded the India chapter, ran scholarship and bootcamp programs, and hosted community events across Europe and Asia.</p><div class="ev"><span>Events</span><a href="https://lu.ma/ZKDAY_Singapore">ZK Day Singapore ↗</a><a href="https://lu.ma/a0s07rta">Women in Web3 Brunch, Singapore ↗</a><a href="https://lu.ma/buildhouristanbul">BUIDL Hour Istanbul ↗</a><a href="https://luma.com/jhkms494">H.E.R. CON London ↗</a></div></div>
+  </div>
+  <div class="strip" id="strip"></div>
+</div></section>
+
+<section id="design" style="padding-top:0"><div class="wrap">
+  <div class="shead"><div class="num">05</div><div><div class="eyebrow">Design</div><h2>Posters I made for our <i>events.</i></h2></div></div>
+  <div class="posters" id="posters"></div>
+</div></section>
+
+<section class="contact" id="contact" style="padding-top:0"><div class="wrap"><div class="cbox">
+  <div class="eyebrow">Get in touch</div>
+  <h2>Let's make something <i>happen.</i></h2>
+  <p>Happy to talk about operations, community, events or growth in web3 and AI.</p>
+  <div class="acts">
+    <a class="btn ind" href="mailto:vennilaseshadri11@gmail.com">vennilaseshadri11@gmail.com</a>
+    <button class="btn" type="button" data-resume>View resume</button>
+    <a class="btn" href="https://www.linkedin.com/in/vennila-seshadri-9b286b192/">LinkedIn</a>
+  </div>
+</div></div></section>
+<footer>© Vennila Seshadri · Pondicherry, India</footer>
+
+<dialog class="res" id="res" aria-label="Resume">
+  <div class="bar"><span>Resume</span><div style="display:flex;gap:8px"><a class="btn" href="resume.pdf" download="Vennila_Seshadri_Resume.pdf">Download PDF</a><button class="btn ind" type="button" id="resclose">Close</button></div></div>
+  <img src="img/resume.jpg" alt="Vennila Seshadri's resume" loading="lazy">
+</dialog>
+
+<script>
+{
+const M=['Operations','Events','Community building','Growth marketing','Partnerships','Programs','Education','Web3','AI','Public speaking'];
+document.getElementById('marq').innerHTML=[...M,...M].map(x=>`<span>${x}</span>`).join('');
+
+const J=[
+['2026','Career break','A year for rest','',['Time off to rest and focus on my wellbeing.'],'pause'],
+['Jan 2025 – Apr 2025','XRPL Commons','Scholarship Resident · Paris',['Education','Research','AI'],['Built <b>an introductory XRP Ledger course</b> for VenaLabs, an education platform.','Led <b>research and operations for Agrify</b>, an AI platform for soil fertility, as it explored expanding into India.']],
+['Apr 2024 – Dec 2024','Router Protocol','Growth & Events Manager · Remote',['Events','Growth','Partnerships'],['Coordinated the team at <b>10+ international conferences</b> across Europe and Southeast Asia.','Ran an influencer campaign with <b>37 partners</b>, and a listing campaign that put the app on <b>75+ platforms</b>.','Planned AMAs and podcasts from idea to launch.']],
+['Sep 2023 – Mar 2024','Exa Protocol','Community Manager · Remote',['Community','Social','Campaigns'],['Built the Discord community from scratch to <b>6,000+ members</b>.','Managed Twitter, LinkedIn and Telegram as followers grew <b>from 20k to 100k+</b>.','Ran a product signup campaign that reached <b>150k+ signups</b>.']],
+['Mar 2023 – Aug 2023','Securr Tech','Growth Marketing Intern · Remote',['Marketing','Community'],['Ran <b>email campaigns</b> with the business team, managed social media, and organized community activities online and in person.']],
+['Apr 2022 – Feb 2023','Rapid Acceleration Partners','Product Marketing Associate · Chennai',['Brand','Content','SEO'],['Set <b>brand strategy</b> and ran campaigns across social media, guest blogs and affiliates.','Wrote SEO-focused technical blogs and started <b>daily team scrums</b>.']]];
+document.getElementById('jobs').innerHTML=J.map(([w,o,r,t,p,c])=>`<div class="job ${c||''}"><div><div class="when">${w}</div><h3>${o}</h3><div class="jr">${r}</div>${t?`<div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div>`:''}</div><ul class="pts">${p.map((x,i)=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const W=[
+['connect','ev','Event','Starknet Connect India','Organized two Chennai editions in 2023 and gave a talk on account abstraction.',[['Event page','https://lu.ma/StarkConnect_Chennai'],['Slides','https://docs.google.com/presentation/d/1HeStMBaH3ISEuUXMCkoOB16ihNWzzsgraGZqw8CH_0Y/edit?usp=sharing']]],
+['london','ev','Event','H.E.R. CON London','A Starknet-sponsored conference during ETHGlobal London. I organized it and joined a panel on diverse communities.',[['Event page','https://luma.com/jhkms494']]],
+['hero','co','Community','H.E.R. DAO India launch','Started the India chapter and opened its Chennai launch with a talk on getting involved.',null],
+['brunch','co','Community','Women in Web3 Brunch','Brunches in Chennai and Bengaluru for women working in the industry.',null],
+['autostark','hk','Hackathon','Autostark','Project manager and pitch lead. 2nd place, Best Use of Starknet, ETHGlobal Paris 2023.',[['ETHGlobal project','https://ethglobal.com/showcase/autostark-g24r9']]],
+['course','ed','Education','Introduction to XRPL','A beginner course for VenaLabs: 12 modules, 29 lessons and 155 quiz questions.',null]];
+document.getElementById('grid').innerHTML=W.map(([f,c,k,t,d,l])=>`<article class="wk"><div class="pic"><img src="img/${f}.jpg" alt="${t}" loading="lazy"><span class="cat ${c}">${k}</span>${l?`<a class="arrow" href="${l[0][1]}" aria-label="${l[0][0]}">↗</a>`:''}</div><h3>${t}</h3><p>${d}</p>${l?`<div class="lks">${l.map(([a,h])=>`<a class="lk" href="${h}">${a} ↗</a>`).join('')}</div>`:''}</article>`).join('');
+
+const S=[['s_istanbul','Speaking at BUIDL Hour','Istanbul · H.E.R. DAO','https://lu.ma/buildhouristanbul'],['s_shebuilds','Speaking at SheBuilds','Chennai · TPG'],['s_sgevent','H.E.R. DAO members','Singapore'],['s_shefi','SheFi Summit','Brussels · H.E.R. DAO'],['s_sgbrunch','H.E.R. DAO Brunch','Singapore']];
+document.getElementById('strip').innerHTML=S.map(([f,t,d,u])=>`<figure><div class="ph"><img src="img/${f}.jpg" alt="${t}, ${d}" loading="lazy"></div><figcaption>${u?`<a href="${u}" style="text-decoration:none">${t} ↗</a>`:t}<span>${d}</span></figcaption></figure>`).join('');
+
+const P=[['p_launch','H.E.R. DAO India launch'],['p_chennai','Chennai launch'],['p_taiko','Scholarship call with Taiko'],['p_stewards','Global Stewards'],['p_brunch','Women in Web3 Brunch'],['p_food','Brunch, second version'],['p_sangam','Web3 Sangam Chennai'],['p_fvm','FVM Chennai with Filecoin']];
+document.getElementById('posters').innerHTML=P.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c} poster" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+
+const dlg=document.getElementById('res');
+document.querySelectorAll('[data-resume]').forEach(b=>b.addEventListener('click',()=>{try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}));
+document.getElementById('resclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+const els=document.querySelectorAll('.shead,.job,.sk,.wk,.role,.strip figure,.posters figure,.cbox');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  els.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+}
+}
+</script>
+</body>
+</html>
