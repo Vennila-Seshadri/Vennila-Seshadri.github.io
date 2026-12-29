@@ -7,7 +7,10 @@
 <meta name="description" content="Vennila Seshadri runs operations, events and communities in web3 and AI.">
 <meta property="og:title" content="Vennila Seshadri">
 <meta property="og:description" content="Operations and community in web3 and AI.">
-<meta property="og:image" content="img/headshot.jpg">
+<meta property="og:image" content="https://vennila-seshadri.github.io/img/headshot.jpg">
+<meta property="og:url" content="https://vennila-seshadri.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%233b2f6b%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Georgia,serif%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%23e8a02a%22%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -312,7 +315,7 @@ document.getElementById('grid').innerHTML=W.map(([f,c,k,t,d,l])=>`<article class
 const S=[['s_istanbul','Speaking at BUIDL Hour','Istanbul · H.E.R. DAO'],['s_shebuilds','Speaking at SheBuilds','Chennai · TPG'],['s_sgevent','H.E.R. DAO members','Singapore'],['s_shefi','SheFi Summit','Brussels · H.E.R. DAO'],['s_sgbrunch','H.E.R. DAO Brunch','Singapore']];
 document.getElementById('strip').innerHTML=S.map(([f,t,d,u])=>`<figure><div class="ph"><img src="img/${f}.jpg" alt="${t}, ${d}" loading="lazy"></div><figcaption>${u?`<a href="${u}" style="text-decoration:none">${t} ↗</a>`:t}<span>${d}</span></figcaption></figure>`).join('');
 
-const P=[['p_launch','H.E.R. DAO India launch'],['p_chennai','Chennai launch'],['p_taiko','Scholarship call with Taiko'],['p_stewards','Global Stewards'],['p_brunch','Women in Web3 Brunch'],['p_food','Brunch, second version'],['p_sangam','Web3 Sangam Chennai'],['p_fvm','FVM Chennai with Filecoin']];
+const P=[['p_launch','H.E.R. DAO India Launch House: save the date'],['p_chennai','H.E.R. DAO India Launch House: Chennai'],['p_taiko','Devconnect scholarship call, with Taiko'],['p_stewards','H.E.R. DAO Global Stewards'],['p_brunch','Women in Web3 Brunch: the guests'],['p_food','Women in Web3 Brunch: the food'],['p_sangam','Web3 Sangam Chennai'],['p_fvm','FVM Chennai, with Filecoin']];
 document.getElementById('posters').innerHTML=P.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c} poster" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
 
 const dlg=document.getElementById('res');
