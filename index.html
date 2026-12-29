@@ -193,7 +193,8 @@ dialog.res .slides img{border-radius:10px;box-shadow:0 6px 18px -12px rgba(34,26
 .cbox .acts{justify-content:center;position:relative}
 .cbox .btn{background:var(--card)}
 .cbox .btn.ind{background:var(--ind)}
-@media(max-width:520px){.cbox .btn{font-size:14.5px;padding:13px 18px;max-width:100%}.cbox .btn.ind{overflow-wrap:anywhere;text-align:center}}
+.cbox .short{display:none}
+@media(max-width:520px){.cbox .full{display:none}.cbox .short{display:inline}}
 footer{text-align:center;padding:24px 0 40px;font-size:13px;color:var(--soft)}
 
 /* resume */
@@ -278,7 +279,7 @@ dialog.res[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
   <h2>Let's make something <i>happen.</i></h2>
   <p>Happy to talk about operations, community, events or growth in web3 and AI.</p>
   <div class="acts">
-    <a class="btn ind" href="mailto:vennilaseshadri11@gmail.com">vennilaseshadri11@gmail.com</a>
+    <a class="btn ind" href="mailto:vennilaseshadri11@gmail.com"><span class="full">vennilaseshadri11@gmail.com</span><span class="short">Email me</span></a>
     <button class="btn" type="button" data-resume>View resume</button>
     <a class="btn" href="https://www.linkedin.com/in/vennila-seshadri-9b286b192/">LinkedIn</a>
   </div>
