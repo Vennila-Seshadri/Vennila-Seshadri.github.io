@@ -14,7 +14,7 @@
 :root{color-scheme:light;--bg:#f8f5ef;--ink:#221a35;--soft:#6c6478;--line:#e7e1d5;--card:#fffdf9;
 --mari:#e8a02a;--mariT:#a8650a;--mari2:#fcefd6;--ind:#3b2f6b;--ind2:#ece9f6;--teal:#2f7d74;--teal2:#dff0ec;--rose:#c9606a;--rose2:#f8e3e3}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
+html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Manrope",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}img{max-width:100%;display:block}p{margin:0}
 h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:500;margin:0;line-height:1.08;letter-spacing:-.015em;font-variation-settings:"SOFT" 60,"opsz" 96}
@@ -259,7 +259,7 @@ dialog.res[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
   <div class="shead"><div class="num">04</div><div><div class="eyebrow">Community</div><h2>The communities I helped <i>grow.</i></h2></div></div>
   <div class="roles">
     <div class="role a"><div class="when">Jan 2023 – Dec 2025</div><h3>The Phoenix Guild</h3><div class="r">Co-Founder &amp; Chennai Chapter Director</div><p>A nonprofit community for women and non-binary people in web3. We ran meetups, workshops and partnerships, and grew to more than 1,000 members.</p><div class="ev"><span>Events</span><a href="https://lu.ma/TPGchennaiXChennaiGeeks">Chennai chapter launch ↗</a><a href="https://lu.ma/StarkConnect_Chennai">Starknet Connect Chennai ↗</a><a href="https://lu.ma/web3-chennai">Web3 Sangam ↗</a></div></div>
-    <div class="role b"><div class="when">Mar 2023 – Sep 2024</div><h3>H.E.R. DAO</h3><div class="r">Global Steward &amp; India Governance</div><p>Founded the India chapter, ran scholarship and bootcamp programs, and hosted community events across Europe and Asia.</p><div class="ev"><span>Events</span><a href="https://lu.ma/ZKDAY_Singapore">ZK Day Singapore ↗</a><a href="https://lu.ma/a0s07rta">Women in Web3 Brunch, Singapore ↗</a><a href="https://lu.ma/buildhouristanbul">BUIDL Hour Istanbul ↗</a><a href="https://luma.com/jhkms494">H.E.R. CON London ↗</a></div></div>
+    <div class="role b"><div class="when">Mar 2023 – Sep 2024</div><h3>H.E.R. DAO</h3><div class="r">Global Steward &amp; India Governance</div><p>Founded the India chapter, ran scholarship and bootcamp programs, and hosted community events across Europe and Asia.</p><div class="ev"><span>Events</span><a href="https://lu.ma/ZKDAY_Singapore">ZK Day Singapore ↗</a><a href="https://lu.ma/a0s07rta">Women in Web3 Brunch, Singapore ↗</a><a href="https://luma.com/jhkms494">H.E.R. CON London ↗</a></div></div>
   </div>
   <div class="strip" id="strip"></div>
 </div></section>
@@ -309,7 +309,7 @@ const W=[
 ['course','ed','Education','Introduction to XRPL','A beginner course for VenaLabs: 12 modules, 29 lessons and 155 quiz questions.',null]];
 document.getElementById('grid').innerHTML=W.map(([f,c,k,t,d,l])=>`<article class="wk"><div class="pic"><img src="img/${f}.jpg" alt="${t}" loading="lazy"><span class="cat ${c}">${k}</span>${l?`<a class="arrow" href="${l[0][1]}" aria-label="${l[0][0]}">↗</a>`:''}</div><h3>${t}</h3><p>${d}</p>${l?`<div class="lks">${l.map(([a,h])=>`<a class="lk" href="${h}">${a} ↗</a>`).join('')}</div>`:''}</article>`).join('');
 
-const S=[['s_istanbul','Speaking at BUIDL Hour','Istanbul · H.E.R. DAO','https://lu.ma/buildhouristanbul'],['s_shebuilds','Speaking at SheBuilds','Chennai · TPG'],['s_sgevent','H.E.R. DAO members','Singapore'],['s_shefi','SheFi Summit','Brussels · H.E.R. DAO'],['s_sgbrunch','H.E.R. DAO Brunch','Singapore']];
+const S=[['s_istanbul','Speaking at BUIDL Hour','Istanbul · H.E.R. DAO'],['s_shebuilds','Speaking at SheBuilds','Chennai · TPG'],['s_sgevent','H.E.R. DAO members','Singapore'],['s_shefi','SheFi Summit','Brussels · H.E.R. DAO'],['s_sgbrunch','H.E.R. DAO Brunch','Singapore']];
 document.getElementById('strip').innerHTML=S.map(([f,t,d,u])=>`<figure><div class="ph"><img src="img/${f}.jpg" alt="${t}, ${d}" loading="lazy"></div><figcaption>${u?`<a href="${u}" style="text-decoration:none">${t} ↗</a>`:t}<span>${d}</span></figcaption></figure>`).join('');
 
 const P=[['p_launch','H.E.R. DAO India launch'],['p_chennai','Chennai launch'],['p_taiko','Scholarship call with Taiko'],['p_stewards','Global Stewards'],['p_brunch','Women in Web3 Brunch'],['p_food','Brunch, second version'],['p_sangam','Web3 Sangam Chennai'],['p_fvm','FVM Chennai with Filecoin']];
