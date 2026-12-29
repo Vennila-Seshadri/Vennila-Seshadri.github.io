@@ -179,7 +179,8 @@ dialog.res .slides img{border-radius:10px;box-shadow:0 6px 18px -12px rgba(34,26
 /* contact */
 .contact{padding-bottom:40px}
 .cbox{background:var(--mari);border:1.5px solid var(--ink);border-radius:36px;padding:clamp(40px,7vw,88px);text-align:center;position:relative;overflow:hidden}
-.cbox::before,.cbox::after{content:"";position:absolute;border-radius:50%;border:1.5px solid rgba(34,26,53,.18)}
+.cbox::before,.cbox::after{content:"";position:absolute;border-radius:50%;border:1.5px solid rgba(34,26,53,.18);pointer-events:none;z-index:0}
+.cbox>*{position:relative;z-index:1}
 .cbox::before{width:420px;height:420px;left:-140px;top:-180px}
 .cbox::after{width:320px;height:320px;right:-100px;bottom:-160px}
 .cbox .eyebrow{color:var(--ink)}.cbox .eyebrow::before{background:var(--ind);box-shadow:0 0 0 4px rgba(59,47,107,.2)}
